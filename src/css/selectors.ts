@@ -599,8 +599,7 @@ function usesHostContext(complex: Selector[]): boolean {
 
 /** `syntax` is true for a selector no browser accepts, false for one css-select cannot evaluate. */
 export type SelectorListResult =
-  | { selectors: CompiledSelector[] }
-  | { error: string; syntax: boolean };
+  { selectors: CompiledSelector[] } | { error: string; syntax: boolean };
 
 /**
  * Compiles a selector list. A list a browser would reject as a whole (a

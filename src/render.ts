@@ -9,11 +9,7 @@ import { MAY_CONTAIN_INVISIBLE, type Removal, stripInvisible } from './unicode.j
 
 /** How white space in a text run is processed (CSS `white-space-collapse`). */
 export type Space =
-  | 'collapse'
-  | 'preserve'
-  | 'preserve-breaks'
-  | 'preserve-spaces'
-  | 'break-spaces';
+  'collapse' | 'preserve' | 'preserve-breaks' | 'preserve-spaces' | 'break-spaces';
 
 /**
  * How a box contributes line structure: `paragraph` is a `<p>`, which

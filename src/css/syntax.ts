@@ -45,8 +45,7 @@ export interface AtRule {
 export type Rule = StyleRule | AtRule;
 
 export type BlockItem =
-  | { kind: 'declarations'; declarations: Declaration[] }
-  | { kind: 'rule'; rule: Rule };
+  { kind: 'declarations'; declarations: Declaration[] } | { kind: 'rule'; rule: Rule };
 
 /**
  * Blocks nested deeper than this are cut short. The component-value parser
