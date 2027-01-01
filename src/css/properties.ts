@@ -33,9 +33,7 @@ export type Display =
   | { kind: 'internal'; role: string };
 
 export type FontSize =
-  | { kind: 'px'; px: number }
-  | { kind: 'scale'; factor: number }
-  | { kind: 'length'; expr: Expr };
+  { kind: 'px'; px: number } | { kind: 'scale'; factor: number } | { kind: 'length'; expr: Expr };
 export type Size = 'auto' | 'none' | 'intrinsic' | Expr;
 export type Offset = 'auto' | Expr;
 export type Overflow = 'visible' | 'hidden' | 'clip' | 'scroll' | 'auto';
